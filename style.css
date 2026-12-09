@@ -5,7 +5,7 @@ body{
 .pass{
     color: green;
 }
-.fail{
+.failed{
     color: red;
 }
 .text-color{
